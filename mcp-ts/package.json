@@ -1,0 +1,36 @@
+{
+  "name": "id-lookup-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for ID Lookup API",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "docker:build": "docker build -t id-lookup-mcp-server:latest .",
+    "docker:build:dev": "docker build --target builder -t id-lookup-mcp-server:dev .",
+    "docker:run": "docker-compose up -d mcp-server",
+    "docker:run:dev": "docker-compose up -d mcp-server-dev",
+    "docker:stop": "docker-compose down",
+    "docker:logs": "docker-compose logs -f mcp-server",
+    "docker:clean": "./docker.sh clean"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.2",
+    "axios": "^1.12.2"
+  },
+  "devDependencies": {
+    "@jest/globals": "^29.7.0",
+    "@types/node": "^24.6.1",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

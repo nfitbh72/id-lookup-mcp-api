@@ -1,0 +1,163 @@
+{
+    "openapi": "3.0.1",
+    "info": {
+      "title": "IdLookupApi",
+      "version": "1.0"
+    },
+    "paths": {
+      "/api/v1/health/db": {
+        "get": {
+          "tags": [
+            "Health"
+          ],
+          "responses": {
+            "200": {
+              "description": "OK"
+            }
+          }
+        }
+      },
+      "/api/v1/member/member_id/{member_id}": {
+        "get": {
+          "tags": [
+            "IdLookup"
+          ],
+          "parameters": [
+            {
+              "name": "member_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "integer",
+                "format": "int32"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "OK",
+              "content": {
+                "text/plain": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IdLookupResponse"
+                  }
+                },
+                "application/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IdLookupResponse"
+                  }
+                },
+                "text/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IdLookupResponse"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/api/v1/member/person_id/{person_id}": {
+        "get": {
+          "tags": [
+            "IdLookup"
+          ],
+          "parameters": [
+            {
+              "name": "person_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "integer",
+                "format": "int32"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "OK",
+              "content": {
+                "text/plain": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IdLookupResponse"
+                  }
+                },
+                "application/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IdLookupResponse"
+                  }
+                },
+                "text/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IdLookupResponse"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "/api/v1/member/cognito_id/{cognito_id}": {
+        "get": {
+          "tags": [
+            "IdLookup"
+          ],
+          "parameters": [
+            {
+              "name": "cognito_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "OK",
+              "content": {
+                "text/plain": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IdLookupResponse"
+                  }
+                },
+                "application/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IdLookupResponse"
+                  }
+                },
+                "text/json": {
+                  "schema": {
+                    "$ref": "#/components/schemas/IdLookupResponse"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "components": {
+      "schemas": {
+        "IdLookupResponse": {
+          "type": "object",
+          "properties": {
+            "member_id": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "person_id": {
+              "type": "integer",
+              "format": "int32",
+              "nullable": true
+            },
+            "cognito_id": {
+              "type": "string",
+              "nullable": true
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  }

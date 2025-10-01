@@ -1,0 +1,15 @@
+@IdLookupApi_HostAddress = http://localhost:5257
+
+### Get by member_id
+GET {{IdLookupApi_HostAddress}}/api/v1/member/member_id/123
+Accept: application/json
+
+### Get by person_id
+GET {{IdLookupApi_HostAddress}}/api/v1/member/person_id/456
+Accept: application/json
+
+### Get by cognito_id
+GET {{IdLookupApi_HostAddress}}/api/v1/member/cognito_id/some-cognito-sub-abc123
+Accept: application/json
+
+###

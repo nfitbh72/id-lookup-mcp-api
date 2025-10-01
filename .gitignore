@@ -1,0 +1,106 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs
+*.log
+logs/
+
+# .NET build output
+**/bin
+**/obj
+
+# VS/VS Code/Rider
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+**/*.rsuser
+.idea/
+*.DotSettings.user
+
+# VS Code workspace-specific settings (keep global .vscode if you use it)
+.vscode/*.code-workspace
+.vscode/*-workspace.json
+.vscode/ipch/
+
+# Test/coverage artifacts
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# NuGet
+**/packages/*
+!**/packages/build/
+*.nupkg
+.nuget/NuGet.Config
+.nuget/NuGet.exe
+.nuget/packages.config
+
+# Publish output
+[Bb]uild/
+artifacts/
+Publish*/
+**/bin/Release/**/publish/
+
+# User secrets
+secrets.json
+
+# Environment files
+.env
+.env.*
+
+# Docker
+.docker/
+**/*.pid
+
+# Node (for IdLookupApi/mcp frontend/server)
+node_modules/
+.npmrc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.package-lock.json
+.pnpm-lock.yaml
+.yarn/
+
+# JetBrains
+.idea/
+*.iml
+
+# Templating cache
+~$*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+~*
+
+# Rider/Resharper caches
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# ASP.NET scaffolding
+ScaffoldingReadMe.txt
+
+# Generated files
+*.g.cs
+*.g.i.cs
+*.Designer.cs
+
+# Local tool manifests
+.dotnet-tools.json

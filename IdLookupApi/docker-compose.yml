@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: id-lookup-api:latest
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+      # Connection string uses the 'db' service host name
+      # You can override this in .env file or use the default below
+      ConnectionStrings__DefaultConnection: ${ConnectionStrings__DefaultConnection:-Server=db,1433;Database=IdLookupDb;User ID=sa;Password=Your_password123;TrustServerCertificate=True;Encrypt=True;}
+    ports:
+      - "8080:8080"
+  

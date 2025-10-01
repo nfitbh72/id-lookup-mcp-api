@@ -1,0 +1,22 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/node_modules/
+
+# .NET artifacts
+*.user
+*.suo
+*.cache
+
+# Docker
+Dockerfile.*
+!.dockerignore
+
+# Build output
+/app/
+/app/publish/
+
+# Secrets (ensure you do not commit real secrets)
+*.secret
+*.env

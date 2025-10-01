@@ -1,0 +1,57 @@
+# .NET build artifacts
+bin/
+obj/
+out/
+
+# Visual Studio / VS for Mac
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / IntelliJ
+.idea/
+*.sln.iml
+
+# VS Code workspace settings (optional to commit)
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# macOS
+.DS_Store
+
+# Coverage / Test results
+TestResult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+packages/
+*.snupkg
+
+# Database / tooling local state
+*.mdf
+*.ldf
+
+# Environment files
+.env
+.env.*
+
+# Local appsettings (keep secrets out of source control)
+appsettings.local.json
+appsettings.*.local.json
+appsettings.Development.Local.json
+
+# Security: do not commit secrets
+secrets.json
+
+# Others
+*.cache
+*.pdb
+
+**/node_modules
